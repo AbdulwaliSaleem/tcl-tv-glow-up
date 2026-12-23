@@ -1,0 +1,38 @@
+{
+  "dock_apps": [
+    "com.google.android.youtube.tv",
+    "com.netflix.ninja",
+    "com.amazon.amazonvideo.livingroom",
+    "com.abrish.ptvsports.cricket.tv",
+    "com.tcl.tv"
+  ],
+  "hidden_apps": [
+    "com.tcl.suspension",
+    "com.tcl.partnercustomizer"
+  ],
+  "live_tv_package": "com.tcl.tv",
+  "columns": 5,
+  "show_greeting": true,
+  "background_color": "#0A0712",
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 10,
+  "wallpaper_order": "sequential",
+  "wallpaper_captions": true,
+  "sky_intensity": 0,
+  "dock_title": false,
+  "dock_glass": true,
+  "dock_opacity": 50,
+  "dock_even_padding": true,
+  "ambient_glow": false,
+  "app_glow": false,
+  "icon_only_buttons": true,
+  "icon_only_inputs": true,
+  "focus_overshoot": false,
+  "advanced_effects": false,
+  "reduced_motion": true,
+  "app_keys": [
+    "scan:561:settings",
+    "scan:365:settings"
+  ],
+  "wallpaper_true_color": true
+}

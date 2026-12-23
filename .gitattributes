@@ -1,0 +1,6 @@
+*.patch -text
+*.py text eol=lf
+*.md text eol=lf
+*.jpg binary
+*.png binary
+*.wav binary

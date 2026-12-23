@@ -1,0 +1,9 @@
+01-ronaldo-ballon-dor.jpg	Ronaldo, Ballon d'Or
+03-salah-super-cup.jpg	Salah, UEFA Super Cup
+04-maradona-1986.jpg	Maradona, World Cup 1986
+05-liverpool-parade.jpg	Liverpool, champions 2025
+06-mbappe-world-cup.jpg	Mbappé, World Cup 2018
+07-messi-2026-final.jpg	Messi, 2026 final
+08-pele-1970.jpg	Pelé, World Cup 1970
+09-van-dijk-premier-league.jpg	Van Dijk, Premier League 2025
+10-france-2018.jpg	France, World Cup 2018

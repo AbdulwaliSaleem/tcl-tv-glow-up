@@ -1,0 +1,7 @@
+downloads/
+adbkey*
+*.keystore
+*.jks
+local.properties
+*.apk
+__pycache__/
