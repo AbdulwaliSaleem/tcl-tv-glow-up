@@ -99,7 +99,7 @@ tools\venv\Scripts\python.exe tools\adb-closed.py 192.168.1.50
 | Settings button did nothing | The remote sends a code that Android has no name for. I captured the raw hardware code and mapped it |
 | Settings button then opened HDMI 1 | The TV's log showed Settings opening, then the TV app taking over two seconds later. I had mapped a second button code to Live TV, which resumes the last input. Both codes now go to Settings |
 | Blurry wallpapers | Started again from the largest originals, sharpened them, and removed one that was a blurry video frame |
-| Text hard to read in light mode | The launcher now paints dark or white shading over each photo itself, so one set of photos works in both modes |
+| My photos had dark shading saved into them, which would have spoiled light mode | The launcher now paints dark or white shading over each photo itself, so one set of photos works in both modes |
 
 ## Good to know
 
