@@ -5,3 +5,5 @@ adbkey*
 local.properties
 *.apk
 __pycache__/
+build/
+.gradle/

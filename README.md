@@ -18,6 +18,14 @@ a creamy click on every button press, light and dark mode, and a live koi pond a
 | **Live screensaver** | Koi Pond: a moving pond that follows the time of day, with ripples and rain |
 | **Fixed remote buttons** | My Settings button did nothing on the new home screen, so it is mapped by its hardware code |
 
+## New: a phone remote to match (beta)
+
+![The remote app in dark and light mode, with the touchpad and number pad](images/remote-app.jpg)
+
+An Android phone app with the same football photos, creamy click, and dark and light mode. It pairs with a code on the TV, so it doesn't need USB debugging.
+**It's a beta: I haven't tested it on a real TV yet.** Get the APK from the [Releases page](https://github.com/AbdulwaliSaleem/tcl-tv-glow-up/releases),
+and see [remote-app](remote-app/README.md) for the setup steps and the code.
+
 ## Credit first
 
 This is built on **[CleanYourTV](https://github.com/Gathin23/cleanyourtv) by Gathin** (MIT), which provides the launcher and the tools that
